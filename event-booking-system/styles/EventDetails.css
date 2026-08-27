@@ -1,0 +1,377 @@
+/* ================================
+   EVENT DETAILS PAGE
+================================ */
+
+.event-details-page {
+  min-height: 100vh;
+  background: #f5f7fb;
+  color: #1f2937;
+}
+
+/* ================================
+   HERO SECTION
+================================ */
+
+.event-hero {
+  position: relative;
+  width: 100%;
+  height: 450px;
+  overflow: hidden;
+}
+
+.event-hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.event-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    rgba(0, 0, 0, 0.8),
+    rgba(0, 0, 0, 0.45),
+    rgba(0, 0, 0, 0.15)
+  );
+
+  display: flex;
+  align-items: center;
+}
+
+.event-hero-content {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  color: white;
+}
+
+.event-category {
+  display: inline-block;
+  background: #2563eb;
+  padding: 8px 18px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+}
+
+.event-hero-content h1 {
+  font-size: 52px;
+  margin: 0 0 15px;
+  font-weight: 800;
+}
+
+.event-hero-content p {
+  font-size: 18px;
+  margin: 0;
+}
+
+/* ================================
+   MAIN CONTAINER
+================================ */
+
+.event-details-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 0;
+}
+
+/* ================================
+   SECTION
+================================ */
+
+.event-section {
+  margin-bottom: 55px;
+}
+
+.event-section h2 {
+  font-size: 30px;
+  margin-bottom: 20px;
+  color: #111827;
+  position: relative;
+}
+
+.event-section h2::after {
+  content: "";
+  display: block;
+  width: 55px;
+  height: 4px;
+  background: #2563eb;
+  margin-top: 8px;
+  border-radius: 5px;
+}
+
+.event-description {
+  font-size: 17px;
+  line-height: 1.8;
+  color: #6b7280;
+  max-width: 950px;
+}
+
+/* ================================
+   EVENT INFORMATION
+================================ */
+
+.event-info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-bottom: 60px;
+}
+
+.info-card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.info-card:hover {
+  transform: translateY(-5px);
+}
+
+.info-icon {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background: #eff6ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 25px;
+}
+
+.info-card h3 {
+  margin: 0 0 6px;
+  font-size: 17px;
+  color: #111827;
+}
+
+.info-card p {
+  margin: 0;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+/* ================================
+   TICKET CARDS
+================================ */
+
+.ticket-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.ticket-card {
+  position: relative;
+  background: white;
+  padding: 35px 25px;
+  text-align: center;
+  border-radius: 18px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.08);
+  border: 2px solid transparent;
+  transition: 0.3s;
+}
+
+.ticket-card:hover {
+  transform: translateY(-8px);
+  border-color: #2563eb;
+}
+
+.ticket-icon {
+  font-size: 45px;
+  margin-bottom: 12px;
+}
+
+.ticket-card h3 {
+  font-size: 24px;
+  margin: 10px 0;
+  color: #111827;
+}
+
+.ticket-price {
+  font-size: 30px;
+  font-weight: 800;
+  color: #2563eb;
+  margin: 15px 0;
+}
+
+.ticket-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.ticket-card li {
+  margin: 10px 0;
+  color: #6b7280;
+}
+
+.ticket-card li::before {
+  content: "✓";
+  color: #16a34a;
+  font-weight: bold;
+  margin-right: 8px;
+}
+
+.ticket-button {
+  width: 100%;
+  padding: 13px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.ticket-button:hover {
+  background: #1d4ed8;
+}
+
+/* ================================
+   POPULAR TICKET
+================================ */
+
+.featured-ticket {
+  border: 2px solid #2563eb;
+  transform: scale(1.03);
+}
+
+.featured-ticket:hover {
+  transform: scale(1.03) translateY(-8px);
+}
+
+.popular-badge {
+  position: absolute;
+  top: -13px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #2563eb;
+  color: white;
+  padding: 6px 18px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* ================================
+   VIP
+================================ */
+
+.vip-ticket {
+  border-color: #f59e0b;
+}
+
+.vip-ticket .ticket-price {
+  color: #d97706;
+}
+
+/* ================================
+   BOOKING SECTION
+================================ */
+
+.booking-section {
+  background: white;
+  border-radius: 20px;
+  padding: 50px 30px;
+  text-align: center;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.08);
+}
+
+.booking-section h2 {
+  font-size: 30px;
+  margin-bottom: 12px;
+  color: #111827;
+}
+
+.booking-section p {
+  color: #6b7280;
+  margin-bottom: 25px;
+}
+
+.book-now-button {
+  border: none;
+  padding: 16px 45px;
+  border-radius: 10px;
+  background: #2563eb;
+  color: white;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.book-now-button:hover {
+  background: #1d4ed8;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.3);
+}
+
+/* ================================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 900px) {
+  .event-hero-content h1 {
+    font-size: 40px;
+  }
+
+  .event-info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ticket-container {
+    grid-template-columns: 1fr;
+  }
+
+  .featured-ticket {
+    transform: none;
+  }
+
+  .featured-ticket:hover {
+    transform: translateY(-8px);
+  }
+}
+
+@media (max-width: 600px) {
+  .event-hero {
+    height: 350px;
+  }
+
+  .event-hero-content h1 {
+    font-size: 32px;
+  }
+
+  .event-hero-content p {
+    font-size: 14px;
+  }
+
+  .event-details-container {
+    width: 92%;
+    padding: 40px 0;
+  }
+
+  .event-section h2 {
+    font-size: 25px;
+  }
+
+  .booking-section {
+    padding: 35px 20px;
+  }
+
+  .booking-section h2 {
+    font-size: 24px;
+  }
+}
