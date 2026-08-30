@@ -1,0 +1,275 @@
+/* =========================
+   MAIN PAGE
+========================= */
+
+.seat-page {
+  min-height: 100vh;
+  width: 100%;
+  background: linear-gradient(135deg, #06224a, #075985);
+  padding: 40px 20px;
+  box-sizing: border-box;
+}
+
+.seat-container {
+  width: 100%;
+  max-width: 1150px;
+  margin: 0 auto;
+}
+
+/* =========================
+   HEADING
+========================= */
+
+.seat-container h1 {
+  text-align: center;
+  color: white;
+  font-size: 36px;
+  margin: 0 0 8px;
+}
+
+.seat-subtitle {
+  text-align: center;
+  color: #dbeafe;
+  font-size: 17px;
+  margin: 0 0 35px;
+}
+
+/* =========================
+   SEAT SECTION
+========================= */
+
+.seat-section {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 16px;
+  padding: 25px;
+  margin-bottom: 20px;
+  box-sizing: border-box;
+}
+
+/* =========================
+   SECTION HEADER
+========================= */
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.section-header h2 {
+  margin: 0;
+  color: white;
+  font-size: 24px;
+}
+
+.section-header span {
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+}
+
+/* =========================
+   SEATS
+========================= */
+
+.seat-row {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: 14px;
+}
+
+.seat {
+  height: 55px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* WHITE = AVAILABLE */
+
+.seat.available {
+  background: white;
+  color: #1f2937;
+  border: 2px solid white;
+}
+
+.seat.available:hover {
+  background: #e0f2fe;
+  border-color: #38bdf8;
+  transform: translateY(-2px);
+}
+
+/* GREEN = USER SELECTED */
+
+.seat.selected {
+  background: #22c55e;
+  color: white;
+  border: 2px solid #22c55e;
+  transform: translateY(-2px);
+}
+
+/* RED = BOOKED */
+
+.seat.booked {
+  background: #ef4444;
+  color: white;
+  border: 2px solid #ef4444;
+  cursor: not-allowed;
+}
+
+/* =========================
+   LEGEND
+========================= */
+
+.legend {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 35px;
+  margin: 30px 0;
+  color: white;
+  font-size: 15px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.legend-box {
+  width: 18px;
+  height: 18px;
+  border-radius: 4px;
+  display: inline-block;
+}
+
+.legend-box.available {
+  background: white;
+  border: 1px solid #d1d5db;
+}
+
+.legend-box.selected {
+  background: #22c55e;
+}
+
+.legend-box.booked {
+  background: #ef4444;
+}
+
+/* =========================
+   BOOKING SUMMARY
+========================= */
+
+.booking-summary {
+  background: white;
+  border-radius: 14px;
+  padding: 20px 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  flex-wrap: wrap;
+  box-sizing: border-box;
+}
+
+.summary-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #1f2937;
+  font-size: 16px;
+}
+
+.total-price {
+  color: #2563eb;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* =========================
+   BOOK BUTTON
+========================= */
+
+.book-button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  padding: 14px 35px;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.book-button:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 900px) {
+  .seat-row {
+    grid-template-columns: repeat(5, 1fr);
+  }
+
+  .booking-summary {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .book-button {
+    width: 100%;
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+  .seat-page {
+    padding: 25px 12px;
+  }
+
+  .seat-container h1 {
+    font-size: 28px;
+  }
+
+  .seat-section {
+    padding: 18px;
+  }
+
+  .section-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .seat-row {
+    grid-template-columns: repeat(5, 1fr);
+    gap: 8px;
+  }
+
+  .seat {
+    height: 45px;
+    font-size: 14px;
+  }
+
+  .legend {
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  .summary-item {
+    flex-wrap: wrap;
+  }
+}
